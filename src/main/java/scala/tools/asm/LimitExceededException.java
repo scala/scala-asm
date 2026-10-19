@@ -1,4 +1,4 @@
-package org.objectweb.asm;
+package scala.tools.asm;
 
 /**
  * Exception thrown when an ASM specific limit is exceeded. This includes limits set by {@link
