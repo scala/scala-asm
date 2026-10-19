@@ -27,7 +27,7 @@
 // THE POSSIBILITY OF SUCH DAMAGE.
 package scala.tools.asm.signature;
 
-import org.objectweb.asm.LimitExceededException;
+import scala.tools.asm.LimitExceededException;
 
 /**
  * A parser for signature literals, as defined in the Java Virtual Machine Specification (JVMS), to

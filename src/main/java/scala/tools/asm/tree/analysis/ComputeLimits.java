@@ -27,7 +27,7 @@
 // THE POSSIBILITY OF SUCH DAMAGE.
 package scala.tools.asm.tree.analysis;
 
-import org.objectweb.asm.LimitExceededException;
+import scala.tools.asm.LimitExceededException;
 
 /**
  * Memory and time limits for potentially costly algorithms.
